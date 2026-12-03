@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ersatzteillager · MechatronikerDev</title>
+<meta name="description" content="Ersatzteillager für die Instandhaltung: Bestand, Mindestbestand, Lagerort, Entnahme mit Anlagenbezug und Bestellliste.">
+<meta name="theme-color" content="#16191d">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/gemeinsam/werkzeug.css?v=7">
+</head>
+<body>
+<header class="kopf">
+  <div class="rahmen kopf-innen">
+    <div>
+      <p class="kennung">Instandhaltung · Bestand und Mindestmenge</p>
+      <h1>Ersatzteillager</h1>
+      <p class="unter" id="untertitel">Ersatzteile finden, entnehmen und rechtzeitig nachbestellen</p>
+    </div>
+    <nav id="nav" class="modul-nav" hidden>
+      <a href="#" data-view="liste">Lager</a>
+      <a href="#bestellen" data-view="bestellen">Bestellliste</a>
+      <a href="#neu" data-view="neu" data-recht="anlagen">+ Artikel</a>
+    </nav>
+  </div>
+</header>
+<main class="rahmen" id="inhalt"></main>
+<footer class="rahmen fuss">
+  <p>Entnehmen dürfen alle mit dem Recht „Wartungen durchführen“. Artikel anlegen, Zugänge und Inventur brauchen das Recht „Anlagen und Geräte anlegen“. Jede Bewegung wird mit Name, Zeit und Anlage gespeichert.</p>
+</footer>
+<script src="/gemeinsam/werkzeug.js?v=2"></script>
+<script src="app.js?v=2"></script>
+</body>
+</html>
